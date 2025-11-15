@@ -45,6 +45,5 @@ coverage/
 tmp/
 temp/
 
-#image folder
-
-images/
+# Image folder
+image/
